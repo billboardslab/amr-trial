@@ -1,0 +1,14 @@
+{
+  "name": "tea-company-photo-generator",
+  "version": "1.0.0",
+  "description": "A mockup photo generator app for a tea company",
+  "main": "src/server.ts",
+  "scripts": {
+    "start": "ts-node src/server.ts"
+  },
+  "dependencies": {
+    "express": "^4.17.1",
+    "dotenv": "^8.2.0",
+    "typescript": "^4.0.0"
+  }
+}
