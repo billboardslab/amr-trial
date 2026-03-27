@@ -1,0 +1,16 @@
+{
+  "company": "Al Attar",
+  "primaryColors": ["#0F6A49", "#D88A2D", "#123524"],
+  "secondaryColors": ["#F7F1E8", "#FFF8E8", "#E9F4EE", "#8F2D18"],
+  "fonts": {
+    "heading": "Inter",
+    "body": "Inter",
+    "arabic": "Tahoma"
+  },
+  "spacing": [4, 8, 12, 16, 24, 32, 48],
+  "exportPresets": [
+    { "id": "social", "name": "Social Media", "scale": 2, "quality": 0.95 },
+    { "id": "web", "name": "Web Banner", "scale": 1, "quality": 0.9 },
+    { "id": "print", "name": "Print Preview", "scale": 2, "quality": 1 }
+  ]
+}
