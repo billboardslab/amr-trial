@@ -1,0 +1,8 @@
+[
+  { "id": "new", "label": "New", "fill": "#0F6A49", "textColor": "#FFFFFF" },
+  { "id": "best", "label": "Best Seller", "fill": "#D88A2D", "textColor": "#FFFFFF" },
+  { "id": "free", "label": "20% Free", "fill": "#8F2D18", "textColor": "#FFFFFF" },
+  { "id": "natural", "label": "Natural", "fill": "#234E34", "textColor": "#FFFFFF" },
+  { "id": "herbal", "label": "Herbal Blend", "fill": "#2E7D32", "textColor": "#FFFFFF" },
+  { "id": "limited", "label": "Limited Offer", "fill": "#C62828", "textColor": "#FFFFFF" }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "id": "prod-green-tea",
+    "name": "Al Attar Pure Green Tea",
+    "category": "Tea",
+    "subtitle": "Refreshing daily antioxidant support",
+    "image": "/assets/products/green-tea.svg",
+    "ingredients": ["Green tea leaves", "Mint hint"],
+    "benefits": ["Natural antioxidants", "Light and clean taste"],
+    "languageVariant": "both"
+  },
+  {
+    "id": "prod-chamomile",
+    "name": "Chamomile Calm",
+    "category": "Herbal",
+    "subtitle": "Night-time relaxation infusion",
+    "image": "/assets/products/chamomile.svg",
+    "ingredients": ["Chamomile flower", "Lemon balm"],
+    "benefits": ["Supports calm mood", "Caffeine free"],
+    "languageVariant": "both"
+  },
+  {
+    "id": "prod-ginger",
+    "name": "Ginger Wellness",
+    "category": "Wellness",
+    "subtitle": "Warm spicy digestive support",
+    "image": "/assets/products/ginger.svg",
+    "ingredients": ["Ginger root", "Cinnamon"],
+    "benefits": ["Digestive comfort", "Warming blend"],
+    "languageVariant": "en"
+  },
+  {
+    "id": "prod-detox",
+    "name": "Daily Detox Mix",
+    "category": "Wellness",
+    "subtitle": "Herbal cleansing support",
+    "image": "/assets/products/detox.svg",
+    "ingredients": ["Nettle", "Dandelion", "Fennel"],
+    "benefits": ["Balanced wellness", "Herbal support"],
+    "languageVariant": "both"
+  },
+  {
+    "id": "prod-hibiscus",
+    "name": "Hibiscus Bloom",
+    "category": "Tea",
+    "subtitle": "Tangy floral refreshment",
+    "image": "/assets/products/hibiscus.svg",
+    "ingredients": ["Hibiscus petals", "Rosehip"],
+    "benefits": ["Vibrant flavor", "Naturally caffeine free"],
+    "languageVariant": "both"
+  },
+  {
+    "id": "prod-moringa",
+    "name": "Moringa Vitality",
+    "category": "Wellness",
+    "subtitle": "Daily nutrient-rich tonic",
+    "image": "/assets/products/moringa.svg",
+    "ingredients": ["Moringa leaves", "Lemongrass"],
+    "benefits": ["Plant-based vitality", "Clean herbal aroma"],
+    "languageVariant": "ar"
+  }
+]
